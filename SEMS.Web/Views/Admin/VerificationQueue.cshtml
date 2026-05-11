@@ -1,0 +1,3 @@
+@model IEnumerable<Payment>
+@{ Layout = "_AdminLayout"; }
+<h2>Verification Queue</h2>@foreach (var p in Model) { <div class="row academic-card p-3 mb-3"><div class="col-md-6"><img src="@p.ProofFilePath" class="img-fluid" /><p>Zoom controls</p></div><div class="col-md-6"><h3>@p.Student.FirstName @p.Student.LastName</h3><p>Amount: @p.AmountPaid</p><p>Date: @p.TransactionDate.ToShortDateString()</p><form asp-action="ApprovePayment" method="post"><input type="hidden" name="id" value="@p.Id" /><button class="btn btn-success">Approve</button><button class="btn btn-danger">Reject</button><button class="btn btn-warning">Request Resubmission</button></form></div></div> }
