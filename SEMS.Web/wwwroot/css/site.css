@@ -1,0 +1,38 @@
+:root { --primary:#0A3D91; --accent:#F4C542; --bg:#F7F9FC; --card:#FFFFFF; --success:#28A745; --warning:#FFC107; --danger:#DC3545; --text:#333333; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:Arial, sans-serif; font-size:16px; }
+h1,h2 { font-family:"Times New Roman", Times, serif; }
+h3,.card-title { font-family:Georgia, serif; font-size:20px; }
+.brand-bar { background:var(--primary); }
+.school-name { font-size:28px; margin:0; letter-spacing:.5px; }
+.tagline { color:#fff7d6; font-style:italic; }
+.logo-mark { width:72px; height:72px; border:3px solid var(--accent); border-radius:50%; display:grid; place-items:center; font-family:Georgia, serif; font-weight:bold; color:var(--accent); }
+.nav-strip { background:#072f70; }
+.btn-primary { background:var(--primary); border-color:var(--primary); }
+.btn-gold { background:var(--accent); border-color:var(--accent); color:#111; font-weight:700; }
+.hero { background:linear-gradient(135deg, rgba(10,61,145,.96), rgba(10,61,145,.78)), radial-gradient(circle at right, #f4c542 0 20%, transparent 21%); color:#fff; padding:90px 0; }
+.hero h2 { font-size:42px; line-height:1.1; max-width:780px; }
+.hero p { font-size:20px; }
+.hero-card { background:#fff; color:var(--primary); min-height:260px; border-radius:24px; box-shadow:0 18px 45px rgba(0,0,0,.22); display:grid; place-items:center; text-align:center; font:700 30px Georgia, serif; padding:2rem; }
+.section-title { font-size:28px; color:var(--primary); margin-bottom:1.25rem; }
+.academic-card,.stat-card,.status-card,.auth-card { background:var(--card); border-radius:16px; box-shadow:0 10px 28px rgba(16,24,40,.08); border:1px solid rgba(10,61,145,.08); }
+.academic-card .card-body { padding:1.5rem; }
+.stats-section { padding:50px 0; background:#fff; }
+.stat-card,.status-card { padding:1.25rem; text-align:center; min-height:120px; display:flex; flex-direction:column; justify-content:center; gap:.5rem; }
+.stat-card strong,.status-card strong { display:block; color:var(--primary); font-size:28px; }
+.footer { background:#092b61; color:white; }
+.auth-hero { min-height:70vh; display:grid; place-items:center; padding:3rem 1rem; background:linear-gradient(135deg, var(--primary), #123f83); }
+.auth-card { width:min(460px, 100%); padding:2rem; }
+.auth-card input { margin-bottom:.75rem; }
+.portal { display:flex; min-height:100vh; }
+.sidebar { width:280px; background:var(--primary); color:#fff; padding:1.5rem; position:sticky; top:0; height:100vh; }
+.sidebar h4 { font-family:Georgia, serif; color:var(--accent); margin-bottom:1rem; }
+.sidebar a { display:block; color:#fff; text-decoration:none; padding:.75rem 1rem; border-radius:10px; margin:.2rem 0; }
+.sidebar a:hover { background:rgba(255,255,255,.14); }
+.portal-main { flex:1; min-width:0; }
+.topbar { background:#fff; padding:1rem 1.5rem; border-bottom:1px solid #e8edf5; font-weight:700; color:var(--primary); }
+.progress-list { display:grid; grid-template-columns:repeat(6,1fr); gap:.75rem; list-style:none; padding:0; counter-reset:step; }
+.progress-list li { background:#eef4ff; border-top:4px solid var(--accent); padding:1rem; border-radius:12px; text-align:center; }
+.dropzone-box { border:2px dashed var(--primary); border-radius:16px; padding:1.5rem; background:#f9fbff; }
+@media (max-width:1023px) { .sidebar { width:220px; } .progress-list { grid-template-columns:repeat(3,1fr); } }
+@media (max-width:767px) { .school-name { font-size:20px; } .hero { padding:55px 0; } .hero h2 { font-size:34px; } .portal { flex-direction:column; } .sidebar { position:static; width:100%; height:auto; } .progress-list { grid-template-columns:1fr; } }

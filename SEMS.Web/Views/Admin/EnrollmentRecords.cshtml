@@ -1,0 +1,3 @@
+@model IEnumerable<EnrollmentRecord>
+@{ Layout = "_AdminLayout"; }
+<h2>Enrollment Records</h2><div class="academic-card p-3"><p>Filters: Academic Year · Semester · Student</p><button class="btn btn-primary">Export PDF</button><button class="btn btn-success">Export Excel</button><table class="table"><tbody>@foreach (var e in Model) { <tr><td>@e.SlipNumber</td><td>@e.Student?.StudentNumber</td><td>@e.TotalUnits</td></tr> }</tbody></table></div>
